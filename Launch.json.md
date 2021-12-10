@@ -1,3 +1,4 @@
+Please change `deviceId: android` with your android deviceId. For example you can run command `flutter devices` to know deviceId of your android device. Use second information, for example `emulator-5554`.
 ```json
 {
     // Use IntelliSense to learn about possible attributes.

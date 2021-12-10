@@ -43,10 +43,10 @@
             ]
         },
         {
-			"name": "Android Staging",
-			"request": "launch",
-			"type": "dart",
-			"deviceId": "android",
+	    "name": "Android Staging",
+	    "request": "launch",
+	    "type": "dart",
+	    "deviceId": "android",
             "program": "lib/main.dart",
             "args": [
                 "--flavor",
@@ -54,12 +54,12 @@
                 "--dart-define",
                 "FLAVOR_TYPE=staging",
             ]
-		},
+        },
         {
-			"name": "Android Preview",
-			"request": "launch",
-			"type": "dart",
-			"deviceId": "android",
+	    "name": "Android Preview",
+	    "request": "launch",
+	    "type": "dart",
+	    "deviceId": "android",
             "program": "lib/main.dart",
             "args": [
                 "--flavor",
@@ -67,12 +67,12 @@
                 "--dart-define",
                 "FLAVOR_TYPE=preview",
             ]
-		},
+	},
         {
-			"name": "Android Production",
-			"request": "launch",
-			"type": "dart",
-			"deviceId": "android",
+	    "name": "Android Production",
+	    "request": "launch",
+	    "type": "dart",
+	    "deviceId": "android",
             "program": "lib/main.dart",
             "args": [
                 "--flavor",
@@ -81,12 +81,12 @@
                 "--dart-define",
                 "FLAVOR_TYPE=production",
             ]
-		},
-		{
-			"name": "iPhone Staging",
-			"request": "launch",
-			"type": "dart",
-			"deviceId": "iphone",
+	},
+	{
+	    "name": "iPhone Staging",
+	    "request": "launch",
+	    "type": "dart",
+	    "deviceId": "iphone",
             "program": "lib/main.dart",
             "args": [
                 "--flavor",
@@ -94,12 +94,12 @@
                 "--dart-define",
                 "FLAVOR_TYPE=staging",
             ]
-		},
+	},
         {
-			"name": "iPhone Preview",
-			"request": "launch",
-			"type": "dart",
-			"deviceId": "iphone",
+	    "name": "iPhone Preview",
+	    "request": "launch",
+	    "type": "dart",
+	    "deviceId": "iphone",
             "program": "lib/main.dart",
             "args": [
                 "--flavor",
@@ -107,7 +107,7 @@
                 "--dart-define",
                 "FLAVOR_TYPE=preview",
             ]
-		},
+	},
         {
             "name": "Web Xenshop Staging",
             "request": "launch",
@@ -150,22 +150,22 @@
         },
     ],
     "compounds": [
-		{
+	{
 			"name": "Mobile Staging",
 			"configurations": ["Android Staging", "iPhone Staging"],
-		},
+	},
         {
 			"name": "Mobile Preview",
 			"configurations": ["Android Preview", "iPhone Preview"],
-		},
+	},
         {
 			"name": "All Platform Staging",
 			"configurations": ["Android Staging", "iPhone Staging", "Web Xenshop Staging"],
-		},
+	},
         {
 			"name": "All Platform Preview",
 			"configurations": ["Android Preview", "iPhone Preview", "Web Xenshop Preview"],
-		}
-	]
+	}
+    ]
 }
 ```

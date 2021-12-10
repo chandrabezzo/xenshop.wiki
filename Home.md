@@ -298,3 +298,5 @@ This application example implementation app for Xendit mobile store platform. Be
 ## Configuration
 To run this application, you need setup [launch.json](https://github.com/chandrabezzo/xenshop/wiki/Launch.json) to apply the configuration easy. But, if you a Android Studio user, you still can use that IDE with different configuration. You need to add configuration at run configuration with same args `flavor` and `dart-define` as you can found in launch.json.
 
+## Git Branch Strategy
+This application implemented using [Trunk Based Development](https://trunkbaseddevelopment.com/) for Git Branch Strategy with `main` as `trunk`.

@@ -7,6 +7,7 @@ This application example implementation app for Xendit mobile store platform. Be
 - Customers should be able to checkout shopping cart and continue their transaction to payment page
 
 # Project Structure
+`
 |-- README.md
 |-- analysis_options.yaml
 |-- android
@@ -286,6 +287,7 @@ This application example implementation app for Xendit mobile store platform. Be
     |   '-- Icon-maskable-512.png
     |-- index.html
     '-- manifest.json
+`
 
 ## Requirements
 - Flutter SDK 2.5.3

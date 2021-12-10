@@ -1,6 +1,6 @@
 # Getting Started
 This Architecture contains several layer:
-- Const
+- [Const](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#const)
 - Data
 - Domain
 - Presentation

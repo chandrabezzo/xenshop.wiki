@@ -11,10 +11,10 @@ Contains all constants value that needed by the project. This layer contains int
 
 ## Data
 Contains class for managerial data from network or local. There are sub layer from data layer:
-- Datasource
-- Mappers
-- Models
-- Repositories
+- [Datasource](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#datasources)
+- [Mappers](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#mappers)
+- [Models](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#models)
+- [Repositories](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#repositories-implementation)
 
 ### Datasources
 Low level to communication direct with client for network or local storage. There will abstract and implementation class. Abstract class used for testing.
@@ -25,10 +25,20 @@ Contains all class to map from models under data with entity under domain.
 ### Models
 Contains class representation for data communication from network or local. Model class can contains another platform/third party.
 
-### Repositories
+### Repositories Implementation
 Contains implementation class of repository as bridge communication from models to entity.
 
 ## Domain
+Contains class for business rules or business proccess:
+- [Entities](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#entities)
+- [Repositories](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#repositories)
+- [Usecases](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#usecases)
+
+### Entities
+
+### Repositories
+
+### Usecases
 
 ## Presentation
 

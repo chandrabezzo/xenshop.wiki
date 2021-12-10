@@ -300,3 +300,6 @@ To run this application, you need setup [launch.json](https://github.com/chandra
 
 ## Git Branch Strategy
 This application implemented using [Trunk Based Development](https://trunkbaseddevelopment.com/) for Git Branch Strategy with `main` as `trunk`. We as engineer can't direct / force push to main, we need create a pull request (PR) with [format applied](https://github.com/chandrabezzo/xenshop/blob/main/pull_request_template.md). Another engineer will review then approve the PR. After PR approved with another engineer, we can merged the PR to main.
+
+## Architechture
+This project implemented with [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html), further [developed](https://github.com/ResoCoder/flutter-tdd-clean-architecture-course) from the [Reso Coder TDD example](https://resocoder.com/flutter-clean-architecture-tdd).

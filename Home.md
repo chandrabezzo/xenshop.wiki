@@ -1,5 +1,5 @@
 # Xenshop
-This application example implementation app for Xendit mobile store platform. Because this application implemented with modularization feature, so we need to concern changes from [xenshop modules](https://github.com/chandrabezzo/xenshop-module). [Core module](https://github.com/chandrabezzo/xenshop-module/tree/main/xenshop_core) need by this application and module to enable some magic when development this app. This application is built with the following features:
+This application is example implementation app for Xendit mobile store platform. This application built with [Flutter](https://flutter.dev/). Because this application implemented with modularization feature, so we need to concern changes from [xenshop modules](https://github.com/chandrabezzo/xenshop-module). [Core module](https://github.com/chandrabezzo/xenshop-module/tree/main/xenshop_core) need by this application and module to enable some magic when development this app. This application is built with the following features:
 - Customers should be able to view the list of the products based on the [product](https://github.com/chandrabezzo/xenshop-module/tree/main/xenshop_product) categories
 - Customers should be able to add the products to the shopping [cart](https://github.com/chandrabezzo/xenshop-module/tree/main/xenshop_cart)
 - Customers should be able to view the products listed on the shopping [cart](https://github.com/chandrabezzo/xenshop-module/tree/main/xenshop_cart)
@@ -299,4 +299,4 @@ This application example implementation app for Xendit mobile store platform. Be
 To run this application, you need setup [launch.json](https://github.com/chandrabezzo/xenshop/wiki/Launch.json) to apply the configuration easy. But, if you a Android Studio user, you still can use that IDE with different configuration. You need to add configuration at run configuration with same args `flavor` and `dart-define` as you can found in launch.json.
 
 ## Git Branch Strategy
-This application implemented using [Trunk Based Development](https://trunkbaseddevelopment.com/) for Git Branch Strategy with `main` as `trunk`.
+This application implemented using [Trunk Based Development](https://trunkbaseddevelopment.com/) for Git Branch Strategy with `main` as `trunk`. We as engineer can't direct / force push to main, we need create a pull request (PR) with [format applied](https://github.com/chandrabezzo/xenshop/blob/main/pull_request_template.md). Another engineer will review then approve the PR. After PR approved with another engineer, we can merged the PR to main.

@@ -14,7 +14,7 @@ Contains class for managerial data from network or local. There are sub layer fr
 - [Datasource](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#datasources)
 - [Mappers](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#mappers)
 - [Models](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#models)
-- [Repositories](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#repositories-implementation)
+- [Repositories Implementation](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#repositories-implementation)
 
 ### Datasources
 Low level to communication direct with client for network or local storage. There will abstract and implementation class. Abstract class used for testing.
@@ -35,11 +35,28 @@ Contains class for business rules or business proccess:
 - [Usecases](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#usecases)
 
 ### Entities
+Contains class representation for business rules/proccess can't contains another platform/third party.
 
 ### Repositories
+Contains abstract class for repositories. This will be plans for data communication. This class usually used for testing.
 
 ### Usecases
+Contains class with specific job. Just execute single responsibilities. In this class can contains business logic.
 
 ## Presentation
+Contains class for user interface:
+- [State Management](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#state-management)
+- [Pages](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#pages)
+- [Widgets](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture#widgets)
+
+### State Management
+Contains class that used for state management stuff. This project use GetX as state management. So, the folder name is get. When you use another state management, for example bloc, you can give folder name as bloc.
+
+### Pages
+Contains class that build the user interface. In this class we will build UI component using method for overrideable UI when have child class.
+
+### Widgets
+Contains class that component widget to support composable user interface.
 
 ## Util
+Contains all util class that can help development procces.
